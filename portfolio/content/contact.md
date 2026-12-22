@@ -1,42 +1,21 @@
 ---
 title: "Connect"
-date: 2024-10-31T16:47:00+05:30
 draft: false
 layout: contact
+description: "Connect with Debdyut Hajra on LinkedIn or GitHub."
 ---
 
-# <span class="section-icon">🤝</span> Let's Connect
+# Let's Connect
 
----
+Bengaluru, India
 
-## <span class="emoji">💼</span> Professional
-
-**<span class="emoji">🔗</span> LinkedIn**: [linkedin.com/in/debdyuthajra](https://linkedin.com/in/debdyuthajra)
-
-**<span class="emoji">💻</span> GitHub**: [github.com/Debdyut](https://github.com/Debdyut)
-
----
-
-## <span class="emoji">🎯</span> Interests
-
-**<span class="emoji">💬</span> Technical Discussions**
-- Payment systems architecture
-- Cloud infrastructure and AWS
-- ARM embedded systems
-- Product management
-
-**<span class="emoji">🤝</span> Collaboration**
-- Open source contributions
-- Technical mentorship
-- Community building
-- Innovation projects
-
-**<span class="emoji">🎤</span> Speaking & Mentorship**
-- Technical workshops
-- Student mentoring
-- Industry presentations
-- Knowledge sharing
+- **LinkedIn**: [linkedin.com/in/debdyuthajra](https://linkedin.com/in/debdyuthajra)
+- **GitHub**: [github.com/Debdyut](https://github.com/Debdyut)
 
 ---
 
-*Open to discussions on payments, product management, embedded systems, and mentorship opportunities.*
+## Interests
+
+Payments and checkout product strategy, cloud platforms, GenAI in product workflows, embedded systems, and mentoring the next generation of engineers.
+
+*Open to technical leadership conversations, mentorship opportunities and speaking engagements. The best way to reach me is LinkedIn.*

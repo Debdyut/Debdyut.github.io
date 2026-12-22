@@ -1,6 +1,6 @@
 ---
 title: "Enterprise Payment Gateway Integration"
-draft: false
+draft: true
 description: "Led Amex Connectivity and Visanet Integration with enterprise payment gateway at Delta Air Lines. Expertise in Java Spring Boot, REST APIs, OAuth, AWS, and Kubernetes for scalable payment processing."
 image: ""
 alt_text: "Payment gateway architecture diagram"

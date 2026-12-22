@@ -1,66 +1,29 @@
 ---
-title: "Open Source & Community"
-date: 2024-10-31T16:47:00+05:30
+title: "Community"
 draft: false
 layout: opensource
+description: "Mentoring, volunteering, publications and community leadership."
 ---
 
-# Open Source & Community
+# Community
 
 ---
 
-## GitHub Projects
+## Mentoring
 
-**ARM Embedded Learning**
-- Comprehensive ARM Cortex-M tutorials
-- Educational resources and examples
-- Community-driven learning materials
+- **Intel Unnati** — 240+ hours mentoring 700+ college students across India (2024–2025)
+- **NITI Aayog Atal Innovation Mission** — Mentor of Change
+- Individual mentees across product, aviation technology and engineering careers
 
-**Technical Documentation**
-- Payment systems integration guides
-- Cloud architecture patterns
-- Best practices documentation
+## Volunteering
 
----
+- Delta Technology Hub Top 5 Volunteer Award (2025), across seven CSR initiatives
+- Technical education and community impact programmes
 
 ## Publications
 
-**Research Papers**
-- "Scope for solar hydrogen power plants along Indian coasts"
-- "Universal fixture design for body mounted LED lights"
-- "Smart street lighting solution for remote rural areas of India"
+Research presented at SPIE Optics + Photonics, San Diego (2017), including work on solar hydrogen power along Indian coasts and smart street lighting for rural India.
 
----
+## Open Source
 
-## Community Leadership
-
-**Mentorship Programs**
-- NITI Aayog Workshop Mentor
-- Intel Unnati Workshop Mentor
-- 200+ students mentored in 2024
-
-**Innovation Recognition**
-- First Runner Up: "Building Apps For the Future" Hackathon
-- Winner: Innovation Pitch Contest
-- Winner: Smart India Hackathon 2017
-
-**Volunteer Work**
-- Delta Air Lines CSR initiatives
-- Technical education programs
-- Community impact projects
-
----
-
-## Certifications
-
-**Microsoft Certified: Azure Solutions Architect Expert**
-
-**Professional Development**
-- Continuous learning in embedded systems
-- ARM architecture specialization
-- Technical leadership development
-
----
-
-*Contributing to the technical community through education, mentorship, and open source development.*
-
+Selected repositories: [ARM Cortex-M tutorials](https://github.com/Debdyut/arm-cortex-m-tutorials), [modern Java guide](https://github.com/Debdyut/modern-java-guide), and more at [github.com/Debdyut](https://github.com/Debdyut).

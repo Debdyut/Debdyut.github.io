@@ -1,6 +1,6 @@
 ---
 title: "AWS Payment Engine Migration"
-draft: false
+draft: true
 image: ""
 alt_text: "AWS cloud architecture diagram"
 summary: "Modernized and migrated Delta's payment engine to AWS cloud infrastructure"

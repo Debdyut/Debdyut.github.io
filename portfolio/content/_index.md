@@ -1,7 +1,7 @@
 ---
 title: "Portfolio"
-date: 2024-10-31T16:47:00+05:30
 draft: false
+description: "Debdyut Hajra — Lead Technical Product Engineer at Delta Technology Hub, working on delta.com checkout, enterprise payments, AWS and GenAI."
 sitemap:
   changefreq: weekly
   priority: 1.0
@@ -9,49 +9,65 @@ sitemap:
 
 # Debdyut Hajra
 
-**Technical Product Engineer | Delta Air Lines**
+**Lead Technical Product Engineer | Delta Technology Hub, Delta Air Lines**
+
+Bengaluru, India
 
 ---
 
-## <span class="section-icon">👤</span> About
+## About
 
-Technical Product Engineer specializing in Enterprise Payments Gateway solutions. I blend technical depth with product management to deliver impactful payment integrations and lead cross-functional teams.
+Technical product leader working at the intersection of payments, digital commerce and AI. From January 2027 I lead product engineering for the delta.com checkout experience, after several years building Delta's enterprise payments platform — multi-acquirer routing, card scheme connectivity, and cloud modernisation on AWS.
 
-Currently expanding expertise into ARM embedded systems and community leadership.
-
----
-
-## <span class="section-icon">⚡</span> Key Expertise
-
-**<span class="emoji">💳</span> Payments Integration**
-- Credit card payments, alternative payment methods
-- Global payment solutions
-- Vendor integrations: Cardinal, Elavon, Visa, Amex
-
-**<span class="emoji">👥</span> Technical Leadership**
-- Leading 2 Agile scrum teams
-- Cross-functional collaboration across 10+ portfolios
-- API Integration: REST APIs, OAuth, Swagger
-
-**<span class="emoji">☁️</span> Cloud & Infrastructure**
-- AWS migration and modernization
-- Kubernetes administration
-- API Gateway setup (Kong, AWS ELB)
+I blend engineering depth with product judgement: roadmaps grounded in how systems actually behave, and delivery led across India–US teams.
 
 ---
 
-## <span class="section-icon">🎯</span> Current Focus
+## Key Expertise
 
-Exploring ARM Cortex-M architecture and embedded systems development while maintaining excellence in payment systems engineering.
+**Payments & Digital Commerce**
+- Enterprise payments platforms and intelligent transaction routing
+- Card scheme and acquirer connectivity (ISO 8583)
+- Checkout experience and conversion-focused product work
 
-Building community through mentorship and technical education.
+**Cloud & Platforms**
+- AWS cloud-native migration and modernisation
+- Kubernetes / OpenShift platform delivery
+- REST APIs and enterprise integration
+
+**GenAI & Product Leadership**
+- Agentic AI workflows for product and Agile teams
+- AI tooling adoption across engineering organisations
+- Stakeholder management, roadmapping and prioritisation
 
 ---
 
-## <span class="section-icon">🏆</span> Recognition
+## Experience
 
-- <span class="emoji">🥈</span> First Runner Up: "Building Apps For the Future" Hackathon
-- <span class="emoji">🥇</span> Winner: Innovation Pitch Contest
-- <span class="emoji">🥇</span> Winner: Smart India Hackathon 2017
-- <span class="emoji">📜</span> Microsoft Certified: Azure Solutions Architect Expert
-- <span class="emoji">👨‍🏫</span> Mentor: NITI Aayog & Intel Unnati Workshops (200+ students)
+**Delta Technology Hub, Delta Air Lines** — 2021 to present
+- Lead Technical Product Engineer I, delta.com checkout (from January 2027)
+- Senior Technical Product Engineer II, enterprise payments (2025–2026)
+- Earlier developer and senior developer roles across payments and digital
+
+**Infosys** — Specialist Programmer (2021)
+- Healthcare payer B2B platform on AWS and Kubernetes
+
+**Cognizant** — Associate (2018–2020)
+- Airline cargo modernisation into Spring Boot microservices; OCR automation
+
+---
+
+## Recognition
+
+- Delta DX Week Hackathon Winner (2025)
+- AWS GameDay Runner-Up (2025)
+- Delta Technology Hub Top 5 Volunteer Award (2025)
+- AWS Certified Generative AI Developer – Professional (2026)
+- Mentor of Change, NITI Aayog Atal Innovation Mission
+- Intel Unnati mentor — 240+ hours, 700+ students (2024–2025)
+
+---
+
+## Education
+
+B.Tech., Electronics and Communication Engineering — B. P. Poddar Institute of Management and Technology (2014–2018). Institute Medal for highest GPA in the department.

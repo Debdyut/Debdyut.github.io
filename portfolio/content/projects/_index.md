@@ -1,7 +1,7 @@
 ---
 title: "Projects"
 draft: false
-description: Technical projects spanning payments, cloud infrastructure, and embedded systems
+description: "Selected work across payments platforms, cloud modernisation, GenAI adoption and community projects."
 sitemap:
   changefreq: weekly
   priority: 0.9
@@ -11,21 +11,28 @@ outputs:
 - RSS
 ---
 
-# <span class="section-icon">🛠️</span> Projects
+# Projects
 
-A collection of technical projects demonstrating expertise across payment systems, cloud architecture, and emerging embedded technologies.
+Selected work — outcomes first, technology second.
 
 ---
 
-## <span class="emoji">🏢</span> Enterprise Solutions
+## Enterprise Payments Platform
 
-Payment gateway integrations, cloud migrations, and scalable API architectures.
+Multi-acquirer payment routing for a global airline: intelligent routing across processors, direct card scheme connectivity, and automatic failover that keeps revenue flowing when a processor goes down.
 
-## <span class="emoji">🔧</span> Embedded Systems
+## Cloud Modernisation
 
-ARM Cortex-M learning journey and embedded development projects.
+Migration of payments workloads to cloud-native AWS and multi-tenant OpenShift, phased by risk with zero disruption to live transaction processing.
 
-## <span class="emoji">💡</span> Innovation
+## GenAI Adoption & Agentic Workflows
 
-Hackathon projects, research publications, and experimental technologies.
+Led AI coding-tool adoption across multiple engineering teams, and built an agentic Agile intelligence companion that supports product managers with planning and reporting workflows.
 
+## Circuitsera
+
+A gamified electronics-learning web app that teaches how everyday devices work through interactive circuit-building puzzles. [circuitsera.vercel.app](https://circuitsera.vercel.app)
+
+## ARM Cortex-M Tutorials
+
+Step-by-step embedded systems tutorials using Raspberry Pi Pico with interactive simulations. [github.com/Debdyut/arm-cortex-m-tutorials](https://github.com/Debdyut/arm-cortex-m-tutorials)

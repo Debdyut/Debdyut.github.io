@@ -1,19 +1,17 @@
 baseURL = 'https://debdyut.github.io/'
 languageCode = 'en-us'
-title = 'Debdyut Hajra - Technical Product Engineer'
+title = 'Debdyut Hajra - Lead Technical Product Engineer'
 theme = 'basic'
 
-# SEO Settings
 enableRobotsTXT = false
 canonifyURLs = true
 
 [params]
  author = "Debdyut Hajra"
- description = "Technical Product Engineer at Delta Air Lines specializing in payment gateway integration, AWS cloud architecture, and ARM embedded systems. Expert in Java, Kubernetes, and product management."
- tagline = "Driving Seamless Payment Experiences"
- role = "Technical Product Owner @Delta Air Lines"
+ description = "Lead Technical Product Engineer at Delta Technology Hub, working on delta.com checkout. Previously enterprise payments platforms, AWS cloud modernisation and GenAI adoption at Delta Air Lines."
+ tagline = "Payments, checkout and AI-augmented product workflows"
+ role = "Lead Technical Product Engineer, Delta Technology Hub"
  design_theme = "minimal-monochrome"
-
  gh_url = "https://api.github.com/users"
  gh_user = "Debdyut"
 
@@ -22,17 +20,14 @@ canonifyURLs = true
     [markup.goldmark.renderer]
       unsafe = true
 
-# SEO and Social
 [social]
   linkedin = "https://linkedin.com/in/debdyuthajra"
   github = "https://github.com/Debdyut"
 
-# Custom sitemap configuration
 [sitemap]
   changefreq = "weekly"
   priority = 0.5
 
-# Output formats
 [outputs]
   home = ["HTML", "RSS", "sitemap"]
 
@@ -43,7 +38,6 @@ canonifyURLs = true
     path = "sitemap"
     isPlainText = true
 
-# Taxonomies
 [taxonomies]
   category = "categories"
   tag = "tags"
