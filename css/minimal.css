@@ -118,6 +118,9 @@ main {
   * { transition: none !important; }
 }
 
+/* Hide duplicate template title when content has its own H1 */
+main > h2:first-child:has(+ h1) { display: none; }
+
 /* ---------- Hero type ---------- */
 h1 {
   font-family: var(--serif);
