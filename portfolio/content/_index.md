@@ -9,9 +9,12 @@ sitemap:
 
 # Debdyut Hajra
 
-**Lead Technical Product Engineer | Delta Technology Hub, Delta Air Lines**
+**Lead Technical Product Engineer**  
+Delta Technology Hub, Delta Air Lines
 
 Bengaluru, India
+
+[View projects →](/projects/)
 
 ---
 
